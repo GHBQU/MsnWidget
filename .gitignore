@@ -1,0 +1,24 @@
+# Build outputs (打包产物不进入源码仓库)
+build-cli/
+build/
+DerivedData/
+*.build/
+dist/
+
+# Xcode / derived state
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+**/*.xcodeproj/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Compiled artifacts
+*.o
+*.swiftmodule
+*.swiftdoc
+
+# Local release assets
+*.zip
+*.dmg
