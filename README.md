@@ -1,5 +1,8 @@
 # MsnWidget · macOS 原生悬浮小组件
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 一个使用 **SwiftUI + AppKit 混合开发**的原生 macOS 桌面应用，模拟 Windows 11 的 Mica（云母）材质悬浮面板。
 最低支持 **macOS 13 Ventura**。**不使用任何网页实现，不嵌入任何浏览器内核**，所有渲染均由 macOS 原生控件完成。
 
@@ -129,3 +132,8 @@ open build-cli/MsnWidget.app
 ## 平台约束
 
 本应用**仅面向 macOS**，不使用任何 Win32 API / Linux / Windows 兼容层；不含浏览器内核。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) 许可协议（SPDX: `LicenseRef-MITNC-1.0`）。
+
